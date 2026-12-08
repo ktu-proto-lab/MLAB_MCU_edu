@@ -90,13 +90,28 @@ The same commands that are used for Ubuntu can be used under Windows
 by using the Windows Subsystem for Linux (WSL).
 Activate it and install Ubuntu by following the guide
 [here](https://ubuntu.com/tutorials/ubuntu-on-windows#1-overview).
-
+--->
 
 ## FPGA Implementation
 
 Hardware simulation has been tested on a BASYS3 FPGA using the Vivado design suite.
 
-##### Program FPGA
+#### Program FPGA
+
+Run on Linux
+```bash
+./script/vivado_create_project.sh
+```
+this creates only initial Vivado 2025.2.1 project.
+
+Then launch Vivado and open project located in `fpga/vivado_proj/MLAB_MCU_edu_Vivado/MLAB_MCU_edu.xpr`.
+
+Then:
+- Run Synthesis, Implementation and Generate Bitstream.
+- Open Hardware Manager -> Auto Connect -> Program Device
+- Program the EEPROM (see [sw/README.md](sw/README.md#Programming)) and plug it into PMOD JA connector.
+<!--
+## FPGA Implementation
 
 1. Create a project in Vivado select BASYS3 board.
 2. Upload RTL files from `rtl/` "Add Sources" -> Select "Add or create design sources" -> "Add Directories" use the following order:
