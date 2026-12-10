@@ -1,0 +1,72 @@
+
+set rtl_files [list \
+    "$rtl_dir/include/prim_ram_1p_pkg.sv" \
+    "$rtl_dir/include/prim_secded_pkg.sv" \
+    "$rtl_dir/include/project_defs.svh" \
+    "$rtl_dir/pdk/RM_IHPSG13_1P_1024x32_c2_bm_bist.v" \
+    "$rtl_dir/pdk/RM_IHPSG13_1P_core_behavioral_bm_bist.v" \
+    "$rtl_dir/primitives/prim_buf.sv" \
+    "$rtl_dir/primitives/prim_generic_buf.sv" \
+    "$rtl_dir/core/ibex_pkg.sv" \
+    "$rtl_dir/core/ibex_tracer_pkg.sv" \
+    "$rtl_dir/core/ibex_wb_stage.sv" \
+    "$rtl_dir/core/ibex_core.sv" \
+    "$rtl_dir/core/ibex_alu.sv" \
+    "$rtl_dir/core/ibex_branch_predict.sv" \
+    "$rtl_dir/core/ibex_compressed_decoder.sv" \
+    "$rtl_dir/core/ibex_controller.sv" \
+    "$rtl_dir/core/ibex_counter.sv" \
+    "$rtl_dir/core/ibex_cs_registers.sv" \
+    "$rtl_dir/core/ibex_csr.sv" \
+    "$rtl_dir/core/ibex_decoder.sv" \
+    "$rtl_dir/core/ibex_dummy_instr.sv" \
+    "$rtl_dir/core/ibex_ex_block.sv" \
+    "$rtl_dir/core/ibex_fetch_fifo.sv" \
+    "$rtl_dir/core/ibex_icache.sv" \
+    "$rtl_dir/core/ibex_id_stage.sv" \
+    "$rtl_dir/core/ibex_if_stage.sv" \
+    "$rtl_dir/core/ibex_load_store_unit.sv" \
+    "$rtl_dir/core/ibex_lockstep.sv" \
+    "$rtl_dir/core/ibex_multdiv_fast.sv" \
+    "$rtl_dir/core/ibex_multdiv_slow.sv" \
+    "$rtl_dir/core/ibex_pkg.sv" \
+    "$rtl_dir/core/ibex_pmp.sv" \
+    "$rtl_dir/core/ibex_prefetch_buffer.sv" \
+    "$rtl_dir/core/ibex_register_file_ff.sv" \
+    "$rtl_dir/core/ibex_top.sv" \
+    "$rtl_dir/peripherals/areset_sync.sv" \
+    "$rtl_dir/peripherals/gpio_defines.v" \
+    "$rtl_dir/peripherals/gpio_top.v" \
+    "$rtl_dir/peripherals/i2c_master_top.v" \
+    "$rtl_dir/peripherals/i2c_master_defines.v" \
+    "$rtl_dir/peripherals/i2c_master_byte_ctrl.v" \
+    "$rtl_dir/peripherals/i2c_master_bit_ctrl.v" \
+    "$rtl_dir/peripherals/wb_access_fsm.sv" \
+    "$rtl_dir/peripherals/i2c_access_fsm.sv" \
+    "$rtl_dir/peripherals/bootloader_top.sv" \
+    "$rtl_dir/peripherals/pit_count.v" \
+    "$rtl_dir/peripherals/pit_prescale.v" \
+    "$rtl_dir/peripherals/pit_regs.v" \
+    "$rtl_dir/peripherals/pit_top.v" \
+    "$rtl_dir/peripherals/pit_wb_bus.v" \
+    "$rtl_dir/peripherals/wbuart_no_fifo.v" \
+    "$rtl_dir/peripherals/rxuart.v" \
+    "$rtl_dir/peripherals/txuart.v" \
+    "$rtl_dir/wb/wb_gpio.sv" \
+    "$rtl_dir/wb/wb_i2c.sv" \
+    "$rtl_dir/wb/wb_uart_no_fifo.sv" \
+    "$rtl_dir/wb/wb_pkg.sv" \
+    "$rtl_dir/wb/wb_if.sv" \
+    "$rtl_dir/wb/core_if.sv" \
+    "$rtl_dir/wb/core2wb.sv" \
+    "$rtl_dir/wb/wb_ibex_top.sv" \
+    "$rtl_dir/wb/wb_interconnect_sharedbus.sv" \
+    "$rtl_dir/wb/wb_pit.sv" \
+    "$rtl_dir/wb/wb_sram_2048x32.sv" \
+    "$rtl_dir/wb/wb_sram_1024x32.sv" \
+    "$rtl_dir/ibex_simple_system.sv" \
+    "$fpga_dir/rtl/fpga_top.sv"\
+]
+
+# Add all files in one go
+add_files $rtl_files

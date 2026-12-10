@@ -97,6 +97,7 @@ Activate it and install Ubuntu by following the guide
 Hardware simulation has been tested on a BASYS3 FPGA using the Vivado design suite.
 
 #### Program FPGA
+Don't forget to enable bootloader in `rtl/include/project_defs.svh` by commenting `define BOOT_SKIP`!!!
 
 Run on Linux
 ```bash
